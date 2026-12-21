@@ -1,0 +1,9 @@
+{
+  "day": "2026-12-20",
+  "recordCount": 5,
+  "firstRecordHash": "fc330ee87111ab428e79ed6292eefc0a7c154856691ecf7b6e3c8bc15d3370e9",
+  "lastRecordHash": "9e1b6a10e9c9e31053e19720692ede0e3adfdf8ff39e8ad1c6665d7daf690062",
+  "digestHash": "27a64cb8e6f35e09b82daabe59b795611f720140b25fb88af1bd9c89af39e24e",
+  "signature": "0c70e99542a2ab2198dca2f904ec07455732df5097763c97aed19379252ecaadfb0621f7ffdd6ba9e34e689d3e78c1ae93be5d795701a4a28c1380a04cf9ad04",
+  "publicKey": "3777f13ee338cfc18475ee0ebc29af45345e5c9f50d67f2fc0613d9f11516023"
+}
